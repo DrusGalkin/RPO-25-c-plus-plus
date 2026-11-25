@@ -8,6 +8,9 @@ int y = 8;
 int snake_x = x/2;
 int snake_y = y/2;
 
+int door_left_crd = x/2 + 2;
+int door_right_crd = door_left_crd;
+
 char total_button = 'D';
 
 void move(char button);
@@ -15,7 +18,19 @@ void move(char button);
 int main(){
     for(int i{}; i < y; i++) {
         for(int j{}; j < x; j++) {
-            if(i == 0 || i == y - 1 || j == 0 || j == x - 1 || snake_x == j && snake_y == i) {
+            if(
+                i == 0 
+                || 
+                i == y - 1 
+                || 
+                j == 0 
+                || 
+                j == x-1
+                || 
+                snake_x == j 
+                && 
+                snake_y == i
+            ) {
                 cout << "*";
             } else {
                 cout << " ";
@@ -26,9 +41,7 @@ int main(){
 
     cin >> total_button;
 
-    move(total_button);
-    cout << "\n\n\n\n\n\n\n\n\n";
-    main();
+
 }
 
 void move(char button) {
