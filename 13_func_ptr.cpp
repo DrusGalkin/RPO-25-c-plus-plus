@@ -9,6 +9,7 @@ int sum(int a, int b);
 int mul(int a, int b);
 int max(int a, int b);
 int min(int a, int b);
+
 int apply(int a, int b, Operatins op);
 
 int main() {
@@ -46,6 +47,7 @@ int main() {
         one = 10, 
         two = -9;
 
+    // for-each 
     for(Operatins op : ops) {
         op(
             one, 
@@ -53,6 +55,7 @@ int main() {
         );
     }
 
+    // for-i
     for(int i = 0; i < sizeof(ops)/sizeof(ops[0]); i++) {
         ops[i](
             one, 
